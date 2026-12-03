@@ -1,0 +1,23 @@
+# Delivery Partner Dashboard
+
+A responsive React dashboard for delivery partners to track current orders, daily earnings and performance metrics.
+
+## Features
+- Summary cards: today's earnings, active orders, delivered, rating
+- Order list with search and status filter (All / Pending / Picked Up / Delivered)
+- Update order status; earnings update automatically on delivery
+- Weekly earnings bar chart
+- Performance metrics: on-time rate, acceptance rate, rating, avg delivery time
+- Online/Offline toggle, automatic dark mode
+- Fully responsive (desktop, tablet, mobile)
+
+## Tech Stack
+HTML, CSS, JavaScript, React (Vite)
+
+## Run locally
+```bash
+npm install
+npm run dev
+```
+ EMAIL = "partner101@gmail.com"
+ PASSWORD = "123456"
